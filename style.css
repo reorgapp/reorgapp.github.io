@@ -201,3 +201,9 @@ h2 {
 .file { max-width: 100%; overflow: hidden; text-overflow: ellipsis; }
 .renames .before, .renames .after { overflow-wrap: anywhere; }
 body { overflow-x: hidden; }
+
+/* Google Play button */
+.button.play { background: var(--ink); color: var(--white); border-color: var(--ink); padding: 0.6rem 1.35rem 0.6rem 1.1rem; gap: 0.65rem; }
+.button.play:hover { background: var(--blue); border-color: var(--blue); color: var(--white); }
+.button.play span { display: flex; flex-direction: column; line-height: 1.1; font-size: 1.1rem; }
+.button.play small { font-size: 0.72rem; font-weight: 500; opacity: 0.8; }

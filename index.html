@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Reorg: your files, finally organised</title>
+  <meta name="description" content="Reorg tidies your Android phone: clear names and folders for downloads, WhatsApp media and documents, similar-photo and chat cleanup. Everything stays on your phone.">
+  <meta property="og:title" content="Reorg: your files, finally organised">
+  <meta property="og:description" content="Clear names and folders for the files on your phone. Only after you approve. Nothing leaves your phone.">
+  <meta property="og:image" content="assets/icon-512.png">
+  <link rel="icon" href="assets/favicon.png">
+  <link rel="apple-touch-icon" href="assets/icon-192.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,400..800&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="./"><img src="assets/icon-192.png" alt="" width="36" height="36">Reorg</a>
+      <nav class="site-nav" aria-label="Main">
+        <a href="#how">How it works</a>
+        <a href="#privacy">Privacy</a>
+        <a href="#pro">Free and Pro</a>
+        <a class="keep" href="privacy.html">Privacy policy</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="wrap">
+        <div>
+          <h1 id="hero-title">Your files, finally organised.</h1>
+          <p class="lede">Reorg reads the downloads, WhatsApp media and documents piling up on your phone, gives them names you can find, and files them into folders. Only after you say yes. Nothing leaves your phone.</p>
+          <div class="actions">
+            <a class="button primary" href="mailto:bairrolyze@gmail.com?subject=Reorg%20beta&amp;body=I%27d%20like%20to%20test%20Reorg.%20My%20Google%20Play%20email%20is%3A%20">Join the beta</a>
+            <a class="button" href="demo.html">Watch the demo</a>
+          </div>
+          <p class="availability">Coming soon to Google Play, for Android 8 and later.</p>
+        </div>
+
+        <div class="sorter" id="sorter" aria-label="Example: Reorg sorting files from Downloads into folders">
+          <div class="sorter-head">
+            <p>Your Downloads folder</p>
+            <button type="button" id="replay" aria-controls="sorter">Show the mess again</button>
+          </div>
+          <div class="pile" id="pile">
+            <span class="pile-label" id="pile-label">6 files, and no idea what half of them are</span>
+          </div>
+          <div class="folders">
+            <div class="folder"><div class="folder-name"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="#0a6cf0" d="M3 6a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>Finance <span>/ Bills</span></div><div class="slot" data-folder="bills"></div></div>
+            <div class="folder"><div class="folder-name"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="#0a6cf0" d="M3 6a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>Finance <span>/ Receipts</span></div><div class="slot" data-folder="receipts"></div></div>
+            <div class="folder"><div class="folder-name"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="#6b2fd6" d="M3 6a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>Work <span>/ Contracts</span></div><div class="slot" data-folder="contracts"></div></div>
+            <div class="folder"><div class="folder-name"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="#6b2fd6" d="M3 6a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>Photos <span>/ Chats</span></div><div class="slot" data-folder="chats"></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="names" aria-labelledby="names-title">
+      <div class="wrap">
+        <h2 id="names-title">It reads the file, then names it properly.</h2>
+        <p class="section-intro">Reorg looks inside PDFs and recognises text in photos and scans, on your phone. It explains every suggestion and how sure it is.</p>
+        <ul class="renames">
+          <li>
+            <span class="before">scan_0099.pdf</span>
+            <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M4 12h15m-5-5 5 5-5 5"/></svg>
+            <span class="after">Phone_Bill_Nov_2026.pdf<small>Finance / Bills</small></span>
+            <p class="why">The text inside mentions a phone bill and a date in November.</p>
+          </li>
+          <li>
+            <span class="before">IMG_20261222_131500.jpg</span>
+            <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M4 12h15m-5-5 5 5-5 5"/></svg>
+            <span class="after">Receipt_Dec_2026.jpg<small>Finance / Receipts</small></span>
+            <p class="why">It's a photo of a receipt, not a holiday picture.</p>
+          </li>
+          <li>
+            <span class="before">IMG-20261201-WA0004.jpg</span>
+            <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M4 12h15m-5-5 5 5-5 5"/></svg>
+            <span class="after">IMG-20261201-WA0004.jpg<small>Photos / Chats</small></span>
+            <p class="why">A photo from WhatsApp keeps its name and goes with your chat photos.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="space" aria-labelledby="space-title">
+      <div class="wrap">
+        <h2 id="space-title">Find the space you didn't know you'd lost.</h2>
+        <p class="section-intro">Photos and videos show as previews, so you can see what you're removing. Everything goes to a bin you can restore from.</p>
+        <div class="space-grid">
+          <div>
+            <h3>Similar photos</h3>
+            <p>Bursts, retakes and copies sent back to you. Reorg points out the sharpest shot to keep.</p>
+          </div>
+          <div>
+            <h3>WhatsApp and Telegram</h3>
+            <p>See how much videos, voice notes, stickers and sent copies take up, and clear the old ones.</p>
+          </div>
+          <div>
+            <h3>Duplicates</h3>
+            <p>The same PDF downloaded three times is found by its content, not its name.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="shots-title">
+      <div class="wrap">
+        <h2 id="shots-title">A look inside.</h2>
+        <div class="shots" tabindex="0" aria-label="App screenshots, scroll sideways">
+          <figure><img src="assets/shot-1.webp" alt="Home: 62 files indexed and a folder plan ready" loading="lazy" width="540" height="960"></figure>
+          <figure><img src="assets/shot-2.webp" alt="Organise: the proposed folder structure, waiting for approval" loading="lazy" width="540" height="960"></figure>
+          <figure><img src="assets/shot-3.webp" alt="Similar photos grouped, with the best shot marked" loading="lazy" width="540" height="960"></figure>
+          <figure><img src="assets/shot-4.webp" alt="WhatsApp cleanup: space used by videos, photos and voice notes" loading="lazy" width="540" height="960"></figure>
+          <figure><img src="assets/shot-5.webp" alt="Activity: every change listed with undo" loading="lazy" width="540" height="960"></figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="how" aria-labelledby="how-title">
+      <div class="wrap">
+        <h2 id="how-title">How it works.</h2>
+        <ol class="steps">
+          <li><h3>Choose what it can see</h3><p>All files, only photos and videos, or folders you pick.</p></li>
+          <li><h3>Scan</h3><p>Reorg reads names, dates and contents. Scanning never changes a file.</p></li>
+          <li><h3>Review the plan</h3><p>Approve one file, a group, or everything it's confident about.</p></li>
+          <li><h3>Undo anything</h3><p>Every move and rename is recorded in Activity and can be reversed.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="privacy" aria-labelledby="privacy-title">
+      <div class="wrap">
+        <h2 id="privacy-title">Your files stay yours.</h2>
+        <div class="promises">
+          <p><strong>No internet access</strong>Reorg has no internet permission, so your files and their contents can't leave the phone.</p>
+          <p><strong>No account, no ads, no tracking</strong>There's nothing to sign up for and nothing watching you.</p>
+          <p><strong>Nothing moves without you</strong>Files are moved or renamed only after you approve.</p>
+          <p><strong>Never deletes on its own</strong>Removed files go to a bin first, until you empty it.</p>
+        </div>
+        <p class="section-intro" style="margin-top:2rem">Read the full <a href="privacy.html">privacy policy</a>.</p>
+      </div>
+    </section>
+
+    <section id="pro" aria-labelledby="pro-title">
+      <div class="wrap">
+        <h2 id="pro-title">Free to organise. Pro for one-tap cleanup.</h2>
+        <div class="plans">
+          <div class="plan">
+            <h3>Reorg</h3>
+            <p class="price">Free</p>
+            <ul>
+              <li>Clear names and folders, applied after you approve</li>
+              <li>Search your files in plain words</li>
+              <li>Find duplicates, similar photos and chat media</li>
+              <li>Move files to the bin one by one, and undo anything</li>
+            </ul>
+          </div>
+          <div class="plan pro">
+            <h3>Reorg Pro</h3>
+            <p class="price">One-time purchase, no subscription</p>
+            <ul>
+              <li>Keep the best of every group of similar photos in one tap</li>
+              <li>Clear old WhatsApp and Telegram media in one tap</li>
+              <li>Organise new files automatically as they arrive</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>Reorg is made by Tellura System.</p>
+      <p><a href="demo.html">Demo videos</a> &nbsp; <a href="privacy.html">Privacy policy</a> &nbsp; <a href="mailto:bairrolyze@gmail.com">bairrolyze@gmail.com</a></p>
+    </div>
+  </footer>
+
+  <script src="sorter.js" defer></script>
+</body>
+</html>
